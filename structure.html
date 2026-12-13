@@ -1,0 +1,38 @@
+<html>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<head>
+    <title>calculator</title>
+    <link rel="stylesheet" type="text/css" href="styling.css">
+    <script src ="funtionality.js" defer></script>
+</head>
+    <body>
+        <div class="calculator">
+            <h1> My Calculator</h1>
+            <div class="calculator-box">
+<input type="textarea" placeholder="0" id="display">
+<div id="button">
+    <button class="operator" onclick="clearvalue()">C</button>
+    <button class="backspace" onclick="deletevalue()">⌫</button>
+    <button class="operator" onclick="appendvalue('%')">%</button>
+    <button class="operator" onclick="appendvalue('/')">/</button><br>
+    <button onclick="appendvalue('7')">7</button>
+    <button onclick="appendvalue('8')">8</button>
+    <button onclick="appendvalue('9')">9</button>
+    <button class="operator"  onclick="appendvalue('*')">*</button><br>
+    <button onclick="appendvalue('4')">4</button>
+    <button onclick="appendvalue('5')">5</button>
+    <button onclick="appendvalue('6')">6</button>
+    <button class="operator"  onclick="appendvalue('-')">-</button><br>
+    <button onclick="appendvalue('1')">1</button>
+    <button onclick="appendvalue('2')">2</button>
+    <button onclick="appendvalue('3')">3</button>
+    <button class="operator" onclick="appendvalue('+')">+</button><br>
+    <button onclick="appendvalue('0')">0</button>
+    <button class="sqrt" onclick="sqrt()">√</button>
+    <button class="decimal" onclick="appendvalue('.')">.</button>
+    <button class="operator" onclick="calculate()">=</button>
+    </div>
+</div>
+</div>
+    </body>  
+
